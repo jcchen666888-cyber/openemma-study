@@ -1,0 +1,41 @@
+# Downloaded upstream repositories and runtime artifacts
+_deps/
+artifacts/
+data/
+models/
+work_dirs/
+
+# Generated outputs are ignored by default; selected evidence is allow-listed.
+outputs/*
+!outputs/.gitkeep
+!outputs/sample/
+!outputs/sample/**
+
+# Local environments, caches, and secrets
+.conda/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.env
+.env.*
+!.env.example
+
+# Large model and dataset files
+*.safetensors
+*.pth
+*.pt
+*.pkl
+*.bin
+*.tgz
+*.tar
+*.tar.gz
+*.zip
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+

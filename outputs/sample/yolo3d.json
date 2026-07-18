@@ -1,0 +1,119 @@
+{
+  "scene": "scene-0103",
+  "frame_index": 9,
+  "sample_token": "a98fba72bde9433fb882032d18aedb2e",
+  "image": "samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151608012404.jpg",
+  "fine_tuned_yolo_weight_bytes": 5482771,
+  "detections_2d": [
+    {
+      "class": "car",
+      "top_left": [
+        0,
+        503
+      ],
+      "bottom_right": [
+        238,
+        686
+      ]
+    },
+    {
+      "class": "car",
+      "top_left": [
+        382,
+        482
+      ],
+      "bottom_right": [
+        604,
+        563
+      ]
+    },
+    {
+      "class": "car",
+      "top_left": [
+        992,
+        488
+      ],
+      "bottom_right": [
+        1107,
+        562
+      ]
+    },
+    {
+      "class": "car",
+      "top_left": [
+        677,
+        480
+      ],
+      "bottom_right": [
+        745,
+        531
+      ]
+    },
+    {
+      "class": "car",
+      "top_left": [
+        854,
+        478
+      ],
+      "bottom_right": [
+        913,
+        527
+      ]
+    },
+    {
+      "class": "trafficcone",
+      "top_left": [
+        1141,
+        500
+      ],
+      "bottom_right": [
+        1167,
+        559
+      ]
+    },
+    {
+      "class": "car",
+      "top_left": [
+        949,
+        475
+      ],
+      "bottom_right": [
+        991,
+        511
+      ]
+    },
+    {
+      "class": "pedestrian",
+      "top_left": [
+        1320,
+        460
+      ],
+      "bottom_right": [
+        1366,
+        560
+      ]
+    },
+    {
+      "class": "car",
+      "top_left": [
+        591,
+        477
+      ],
+      "bottom_right": [
+        653,
+        524
+      ]
+    },
+    {
+      "class": "car",
+      "top_left": [
+        19,
+        494
+      ],
+      "bottom_right": [
+        262,
+        597
+      ]
+    }
+  ]
+}

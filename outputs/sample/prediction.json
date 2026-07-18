@@ -1,0 +1,223 @@
+{
+  "protocol": {
+    "upstream_revision": "8403ea636696c5c10e8fdeca566410de0a07e449",
+    "model_id": "Qwen/Qwen2-VL-7B-Instruct",
+    "model_revision": "eed13092ef92e448dd6875b2a00151bd3f7db0ac",
+    "dataset": "nuScenes v1.0-mini",
+    "scene": "scene-0103",
+    "start_index": 0,
+    "observation_steps": 10,
+    "future_steps": 10,
+    "dt_seconds": 0.5,
+    "input_modality": "current CAM_FRONT image + 10 historical ego controls",
+    "decoding": "greedy"
+  },
+  "tokens": {
+    "observation": [
+      "3e8750f331d7499e9b5123e9eb70f2e2",
+      "3950bd41f74548429c0f7700ff3d8269",
+      "c5f58c19249d4137ae063b0e9ecd8b8e",
+      "700c1a25559b4433be532de3475e58a9",
+      "747aa46b9a4641fe90db05d97db2acea",
+      "f4f86af4da3b49e79497deda5c5f223a",
+      "6832e717621341568c759151b5974512",
+      "c59e60042a8643e899008da2e446acca",
+      "fa65a298c01f44e7a182bbf9e5fe3697",
+      "a98fba72bde9433fb882032d18aedb2e"
+    ],
+    "future": [
+      "b6b0d9f2f2e14a3aaa2c8aedeb1edb69",
+      "796b1988dd254f74bf2fb19ba9c5b8c6",
+      "0d0700a2284e477db876c3ee1d864668",
+      "de7593d76648450e947ba0c203dee1b0",
+      "f753d3f87e5b40af87ff2cbf7c8e7082",
+      "b22fa0b3c34f47b6a360b60f35d5d567",
+      "0a0d6b8c2e884134a3b48df43d54c36a",
+      "8e9c2cba0ee74056aa3746e8391d54a9",
+      "fdc39b23ab4242eda6ec5e1e6574fe33",
+      "9ee4020153674b9e9943d395ff8cfdf3"
+    ],
+    "timestamps_us": [
+      1533151603547590,
+      1533151604048025,
+      1533151604547893,
+      1533151605047769,
+      1533151605548192,
+      1533151606048630,
+      1533151606549066,
+      1533151607048933,
+      1533151607548824,
+      1533151608048151,
+      1533151608548020,
+      1533151609047890,
+      1533151609547766,
+      1533151609947025,
+      1533151610446899,
+      1533151610946785,
+      1533151611446636,
+      1533151611896734,
+      1533151612397179,
+      1533151612897588
+    ]
+  },
+  "history": {
+    "speed_mps": [
+      8.546250264544708,
+      8.546250264544708,
+      8.442053602876971,
+      8.364119646009494,
+      8.348052958659965,
+      8.549695036085016,
+      8.69763289332833,
+      8.925355946028485,
+      8.960341413762459,
+      8.992635792380824
+    ],
+    "curvature_per_m": [
+      -0.0053716537915721955,
+      -0.0053716537915721955,
+      -0.0059478637169032705,
+      -0.0064129092006288075,
+      -0.006775767883998866,
+      -0.006482432066100135,
+      -0.005895464406158279,
+      -0.0049062494523492055,
+      -0.0015889619017177275,
+      -0.0015889619017177275
+    ]
+  },
+  "reasoning": {
+    "scene": "The image depicts a city street with the following observations:\n\n1. **Traffic Lights**: There are no visible traffic lights in the image.\n2. **Lane Markings**: The street has two lanes in each direction, separated by a double yellow line. There are also white dashed lines indicating the edge of the lanes.\n3. **Road Geometry**: The road is a two-way street with buildings on both sides. The buildings are multi-story and appear to be made of brick. There is a large archway on the right side of the image.\n4. **Vehicles**: There are several cars parked along the sides of the street. Some",
+    "objects": "1. **Black SUV (Image Location: Left side of the road, slightly ahead of the ego vehicle)**\n   - **Current Motion:** The SUV is moving in the same direction as the ego vehicle, likely at a similar speed.\n   - **Why it matters:** The SUV is a significant obstacle because it is in the same lane as the ego vehicle, and any sudden braking or lane changes by the SUV could lead to a collision.\n\n2. **Silver sedan (Image Location: Center of the road, slightly ahead of the ego vehicle)**\n   - **Current Motion:** The sedan is moving in the same direction as the ego",
+    "intent": "The high-level ego intent is to maintain speed. The lane geometry shows a straight path with no immediate turns, and the traffic appears to be flowing smoothly without any signs of congestion or obstacles. Therefore, it is reasonable to maintain the current speed and continue driving in the center of the lane.",
+    "controls": "[8.55, -0.54], [8.55, -0.54], [8.44, -0.59], [8.36, -0.64], [8.35, -0.68], [8.55, -0.65], [8.70, -0.59], [8.93, -0.49], [8.96, -0.16], [8.99, -0.16]"
+  },
+  "prediction": {
+    "speed_mps": [
+      8.55,
+      8.55,
+      8.44,
+      8.36,
+      8.35,
+      8.55,
+      8.7,
+      8.93,
+      8.96,
+      8.99
+    ],
+    "curvature_per_m": [
+      -0.0054,
+      -0.0054,
+      -0.0059,
+      -0.0064,
+      -0.0068000000000000005,
+      -0.006500000000000001,
+      -0.0059,
+      -0.0049,
+      -0.0016,
+      -0.0016
+    ],
+    "trajectory_global_xy_m": [
+      [
+        634.7606601713189,
+        1622.384066827365
+      ],
+      [
+        637.929502773914,
+        1619.5145613717195
+      ],
+      [
+        640.9887249251531,
+        1616.6077487136063
+      ],
+      [
+        643.9435906684745,
+        1613.651202005207
+      ],
+      [
+        646.8123930837016,
+        1610.617953300866
+      ],
+      [
+        649.6615211721112,
+        1607.4307767861692
+      ],
+      [
+        652.4729332518631,
+        1604.111369893692
+      ],
+      [
+        655.2768681386287,
+        1600.6365786552465
+      ],
+      [
+        658.0392930235557,
+        1597.1096240545837
+      ],
+      [
+        660.7854875516855,
+        1593.551051220754
+      ]
+    ]
+  },
+  "ground_truth": {
+    "trajectory_global_xy_m": [
+      [
+        634.881503482864,
+        1622.3184138265988
+      ],
+      [
+        637.8888836006734,
+        1619.774862663559
+      ],
+      [
+        640.4212008594247,
+        1617.6347623272095
+      ],
+      [
+        642.0459506112852,
+        1616.2543937872708
+      ],
+      [
+        643.6277724141914,
+        1614.9164274990083
+      ],
+      [
+        644.7443068232269,
+        1613.9696139531259
+      ],
+      [
+        645.4603644280983,
+        1613.3602552538446
+      ],
+      [
+        646.0306095061912,
+        1612.871966606263
+      ],
+      [
+        646.6673441944947,
+        1612.324817292305
+      ],
+      [
+        647.3615623621754,
+        1611.7277058299865
+      ]
+    ]
+  },
+  "metrics": {
+    "ade_1s_m": 0.20048877717408686,
+    "ade_2s_m": 1.1989503280075706,
+    "ade_3s_m": 3.054475032615624,
+    "ade_5s_m": 8.686147051986842,
+    "fde_5s_m": 22.59629483514705
+  },
+  "timing": {
+    "model_load_seconds": 8.046635199978482,
+    "four_generations_seconds": 23.998134900000878
+  },
+  "runtime": {
+    "torch": "2.5.1+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4090 D"
+  }
+}

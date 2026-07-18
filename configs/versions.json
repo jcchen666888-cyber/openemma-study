@@ -1,0 +1,23 @@
+{
+  "openemma": {
+    "repository": "https://github.com/taco-group/OpenEMMA",
+    "revision": "8403ea636696c5c10e8fdeca566410de0a07e449"
+  },
+  "model": {
+    "id": "Qwen/Qwen2-VL-7B-Instruct",
+    "revision": "eed13092ef92e448dd6875b2a00151bd3f7db0ac"
+  },
+  "visual_specialist": {
+    "yolo11n_nuimages_bytes": 5482771,
+    "yolo11n_nuimages_sha256": "58146FCF65A121F66062BC79789A96591B805B138C9C30B184EFFD3CE98435D4",
+    "resnet18_sha256": "186980839060EA2D4BC9E83DE04B856384604F9A9AAF1C23A7D6143B24F21186"
+  },
+  "dataset": {
+    "name": "nuScenes v1.0-mini",
+    "archive_bytes": 4168148189,
+    "expected_scenes": 10,
+    "expected_samples": 404,
+    "expected_sample_data": 31206
+  }
+}
+
